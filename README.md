@@ -10,12 +10,12 @@
 
 - صفحة التحميل: https://sadrmdan976-hub.github.io/hope-journey/
 - ويندوز (يشغّل المنصة كاملة): [HOPE-JOURNEY-Windows-1.2.1.zip](../../releases/latest/download/HOPE-JOURNEY-Windows-1.2.1.zip)
-- أندرويد (تطبيق الهاتف): [HOPE-JOURNEY-Android-1.2.apk](../../releases/latest/download/HOPE-JOURNEY-Android-1.2.apk)
+- أندرويد (تطبيق الهاتف): [HOPE-JOURNEY-Android-1.3.apk](../../releases/latest/download/HOPE-JOURNEY-Android-1.3.apk)
 
-## الإصدارات 1.2.1 (ويندوز) و1.2 (أندرويد) — 10 ديسمبر 2026
+## الإصدارات 1.2.1 (ويندوز) و1.3 (أندرويد) — 10 ديسمبر 2026
 
 - تطبيق ويندوز 1.2.1 مستقل (64-bit) يشغّل المنصة بضغطة واحدة، ويدعم المفتاح الخاص المشفّر (DPAPI).
-- تطبيق أندرويد 1.2 (7.0+) يعمل على أي شبكة عبر رابط ثابت يتحدّث تلقائيًا: https://sadrmdan976-hub.github.io/hj/
+- تطبيق أندرويد 1.3 (7.0+) يعمل على أي شبكة عبر رابط ثابت يتحدّث تلقائيًا: https://sadrmdan976-hub.github.io/hj/ — يضيف الدردشة الخاصة مع الإدارة المركزية، وشاشة بدء فخمة، وتقوية أمان WebView.
 - صفحة تثبيت داخل الموقع العام نفسه مع بصمات SHA-256 وخطوات التثبيت.
 - بياناتك تبقى على جهازك؛ الحزم لا تحتوي أي قاعدة بيانات أو إعدادات.
 
@@ -25,7 +25,7 @@
 
 ```
 sha256sum HOPE-JOURNEY-Windows-1.2.1.zip
-sha256sum HOPE-JOURNEY-Android-1.2.apk
+sha256sum HOPE-JOURNEY-Android-1.3.apk
 ```
 
 ## المتطلبات
